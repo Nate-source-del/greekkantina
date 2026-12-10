@@ -53,3 +53,5 @@ footer{background:var(--navy);color:#fff;text-align:center;padding:24px 18px 30p
 footer a{color:#fff}
 footer p{margin:4px 0}
 .follow{font-weight:800}.verse{font-family:"GK Script",cursive;font-size:1.5rem;margin:6px 0!important}.where{letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+.hours{list-style:none;margin:8px 0 16px;padding:0;font-weight:700}
+footer .hours{margin:4px 0;font-weight:600;font-size:.78rem;letter-spacing:.04em}
