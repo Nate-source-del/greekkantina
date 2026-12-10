@@ -1,2 +1,2 @@
 # greekkantina
-Greek Kantina food truck website
+Website for Greek Kantina. Static site served by GitHub Pages.
