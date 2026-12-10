@@ -1,0 +1,55 @@
+@font-face{font-family:"GK Script";src:url(fonts/Yellowtail-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"GK Sans";src:url(fonts/Montserrat-VariableFont_wght.ttf) format("truetype");font-weight:100 900;font-display:swap}
+:root{--navy:#12275c;--sky:#7ec3ea;--sky2:#cfe9f8;--wash:rgba(255,255,255,.84)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"GK Sans",Montserrat,Arial,sans-serif;font-weight:500;color:var(--navy);line-height:1.5;font-size:16px;background:#fff}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--wash),var(--wash)),url(img/mykonos-tall.jpg) center/cover no-repeat}
+@media (min-width:820px){body::before{background:linear-gradient(var(--wash),var(--wash)),url(img/mykonos-wide.jpg) center/cover no-repeat}}
+a{color:var(--navy)}
+.top{text-align:center;padding:22px 16px 6px}
+.logo{display:inline-block;text-decoration:none;color:var(--navy)}
+.logo .script{display:block;font-family:"GK Script",cursive;font-size:clamp(2.6rem,11vw,4.2rem);line-height:1;letter-spacing:.01em}
+.logo .sub{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;letter-spacing:.42em;font-size:.72rem;margin-top:6px}
+.logo .sub i{display:block;width:34px;height:2px;background:var(--navy)}
+nav{margin-top:14px;display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+nav a{font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:8px 12px;border-radius:999px}
+nav a.on,nav a:hover{background:var(--sky2)}
+main{max-width:720px;margin:0 auto;padding:8px 18px 28px}
+.hero{text-align:center;padding:10px 0 4px}
+.truck{width:min(360px,86%);height:auto}
+.tag{font-weight:800;letter-spacing:.28em;text-transform:uppercase;font-size:.9rem;margin:4px 0 14px}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:6px}
+.btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;padding:13px 22px;border-radius:999px;border:2px solid var(--navy)}
+.btn.ghost{background:rgba(255,255,255,.7);color:var(--navy)}
+.swash{display:inline-block;margin:0;text-transform:uppercase;font-weight:900;letter-spacing:.2em;font-size:clamp(1.15rem,5vw,1.6rem);line-height:1.1;padding:.5em 1.6em .5em 1.2em;background:url(img/swash.svg) center/100% 100% no-repeat}
+.swash>span{position:relative}
+.menutitle{margin:26px 0 8px;text-align:center;font-size:inherit;display:flex;align-items:center;justify-content:center;gap:14px}
+.olive{height:auto;width:78px}
+.msec{margin:18px 0 26px;text-align:center}
+.secprice{font-weight:900;font-size:1.6rem;margin:6px 0 8px;letter-spacing:.06em}
+.items,.steps,.prices{list-style:none;margin:0;padding:0;text-align:left}
+.items li,.steps li{padding:9px 4px;border-bottom:1px dotted rgba(18,39,92,.35)}
+.items li:last-child,.steps li:last-child{border-bottom:0}
+.items strong,.steps strong{display:block;text-transform:uppercase;letter-spacing:.08em;font-size:.95rem}
+.d{display:block;font-weight:500;font-size:.93rem}
+.steps{counter-reset:s}
+.steps li{counter-increment:s;padding-left:38px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:4px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:.8rem;text-align:center;line-height:24px}
+.prices li{padding:8px 4px}
+.row{display:flex;align-items:baseline;gap:6px}
+.nm{font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.95rem}
+.dots{flex:1;border-bottom:2px dotted rgba(18,39,92,.5);transform:translateY(-4px);min-width:16px}
+.pr{font-weight:900}
+.say,.visit{text-align:center;margin:30px 0}
+.say ul{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px 18px;text-align:left}
+.say li{padding:4px 0;border-bottom:1px dotted rgba(18,39,92,.3)}
+.small,.note{font-size:.85rem}
+.big{font-weight:800;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;margin:14px 0}
+.card{background:var(--wash);border:2px solid var(--navy);border-radius:16px;padding:6px 20px 16px;margin:18px 0}
+.card h2{text-transform:uppercase;letter-spacing:.14em;font-size:1.05rem}
+.center{text-align:center}
+footer{background:var(--navy);color:#fff;text-align:center;padding:24px 18px 30px}
+footer a{color:#fff}
+footer p{margin:4px 0}
+.follow{font-weight:800}.verse{font-family:"GK Script",cursive;font-size:1.5rem;margin:6px 0!important}.where{letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}

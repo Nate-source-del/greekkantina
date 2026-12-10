@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" role="img" aria-label="Greek Kantina food truck with a Greek flag">
+<g fill="none" stroke="#12275c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<!-- flag -->
+<line x1="62" y1="68" x2="62" y2="22"/>
+<g transform="translate(64,22)" stroke-width="1.5"><clipPath id="fl"><rect width="40" height="27"/></clipPath><g clip-path="url(#fl)"><rect x="0" y="0" width="40" height="3" fill="#1f5fb5"/><rect x="0" y="3" width="40" height="3" fill="#fff"/><rect x="0" y="6" width="40" height="3" fill="#1f5fb5"/><rect x="0" y="9" width="40" height="3" fill="#fff"/><rect x="0" y="12" width="40" height="3" fill="#1f5fb5"/><rect x="0" y="15" width="40" height="3" fill="#fff"/><rect x="0" y="18" width="40" height="3" fill="#1f5fb5"/><rect x="0" y="21" width="40" height="3" fill="#fff"/><rect x="0" y="24" width="40" height="3" fill="#1f5fb5"/><rect width="15" height="15" fill="#1f5fb5" stroke="none"/><rect x="6" y="0" width="3" height="15" fill="#fff" stroke="none"/><rect x="0" y="6" width="15" height="3" fill="#fff" stroke="none"/></g><rect width="40" height="27" fill="none"/></g>
+<!-- body -->
+<path d="M34 168 V82 a10 10 0 0 1 10 -10 H262 V168" fill="#fff"/>
+<!-- cab -->
+<path d="M262 96 H302 q10 0 16 9 l16 28 q4 8 4 18 V168 H262 Z" fill="#fff"/>
+<path d="M272 106 H300 q6 0 9 5 l12 22 H272 Z" fill="#cfe9f8"/>
+<line x1="266" y1="150" x2="334" y2="150" stroke-width="3"/>
+<!-- window + counter -->
+<rect x="62" y="104" width="170" height="46" rx="3" fill="#cfe9f8"/>
+<line x1="56" y1="152" x2="238" y2="152" stroke-width="5"/>
+<!-- side stripes -->
+<rect x="34" y="156" width="228" height="12" fill="#5fb4e6" stroke-width="3"/>
+</g>
+<!-- awning -->
+<g stroke="#12275c" stroke-width="3" stroke-linejoin="round">
+<clipPath id="aw"><path d="M52 76 H242 L248 104 H46 Z"/></clipPath>
+<g clip-path="url(#aw)"><rect x="46" y="70" width="16" height="40" fill="#5fb4e6"/><rect x="62" y="70" width="16" height="40" fill="#fff"/><rect x="78" y="70" width="16" height="40" fill="#5fb4e6"/><rect x="94" y="70" width="16" height="40" fill="#fff"/><rect x="110" y="70" width="16" height="40" fill="#5fb4e6"/><rect x="126" y="70" width="16" height="40" fill="#fff"/><rect x="142" y="70" width="16" height="40" fill="#5fb4e6"/><rect x="158" y="70" width="16" height="40" fill="#fff"/><rect x="174" y="70" width="16" height="40" fill="#5fb4e6"/><rect x="190" y="70" width="16" height="40" fill="#fff"/><rect x="206" y="70" width="16" height="40" fill="#5fb4e6"/><rect x="222" y="70" width="16" height="40" fill="#fff"/><rect x="238" y="70" width="16" height="40" fill="#5fb4e6"/></g>
+<path d="M52 76 H242 L248 104 H46 Z" fill="none"/>
+<path d="M46 104 q8.4 10 16.9 0" fill="#5fb4e6"/><path d="M62.9 104 q8.4 10 16.9 0" fill="#fff"/><path d="M79.8 104 q8.4 10 16.9 0" fill="#5fb4e6"/><path d="M96.69999999999999 104 q8.4 10 16.9 0" fill="#fff"/><path d="M113.6 104 q8.4 10 16.9 0" fill="#5fb4e6"/><path d="M130.5 104 q8.4 10 16.9 0" fill="#fff"/><path d="M147.39999999999998 104 q8.4 10 16.9 0" fill="#5fb4e6"/><path d="M164.29999999999998 104 q8.4 10 16.9 0" fill="#fff"/><path d="M181.2 104 q8.4 10 16.9 0" fill="#5fb4e6"/><path d="M198.1 104 q8.4 10 16.9 0" fill="#fff"/><path d="M215 104 q8.4 10 16.9 0" fill="#5fb4e6"/><path d="M231.89999999999998 104 q8.4 10 16.9 0" fill="#fff"/>
+</g>
+<!-- wheels -->
+<g stroke="#12275c" stroke-width="4"><circle cx="96" cy="176" r="24" fill="#fff"/><circle cx="96" cy="176" r="9" fill="#5fb4e6"/><circle cx="292" cy="176" r="24" fill="#fff"/><circle cx="292" cy="176" r="9" fill="#5fb4e6"/></g>
+<!-- ground -->
+<line x1="20" y1="202" x2="346" y2="202" stroke="#12275c" stroke-width="3" stroke-linecap="round"/>
+</svg>
